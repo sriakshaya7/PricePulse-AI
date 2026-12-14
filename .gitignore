@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+pricepulse.db
+.venv/
+node_modules/
+.env
